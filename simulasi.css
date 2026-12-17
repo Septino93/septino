@@ -475,3 +475,42 @@
 .life-summary-grid .shortage-highlight span,.retirement-result-grid .shortage-highlight span{margin-bottom:7px;color:#31577e;font-size:.82rem;font-weight:800}
 .life-summary-grid .shortage-highlight strong,.retirement-result-grid .shortage-highlight strong{color:#1d4ed8;font-size:clamp(1.8rem,6vw,2.65rem);font-weight:900;letter-spacing:-.04em;line-height:1.15}
 @media(max-width:520px){.life-summary-grid .shortage-highlight,.retirement-result-grid .shortage-highlight{padding:18px 12px}.life-summary-grid .shortage-highlight strong,.retirement-result-grid .shortage-highlight strong{font-size:clamp(1.65rem,8vw,2.25rem)}}
+
+/* Kartu kebutuhan ideal berada di slot kanan setelah rasio, sejajar dengan kartu ringkasan. */
+.life-summary-grid > .result-card,
+.retirement-result-grid > .result-card{
+  min-width:0;
+  min-height:76px;
+  margin:0;
+  padding:14px 10px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:#f8fafc;
+  border:1px solid #e2e8f0;
+  border-radius:15px;
+}
+.life-summary-grid > .result-card span,
+.retirement-result-grid > .result-card span{
+  margin:0 0 4px;
+  color:#64748b;
+  font-size:.72rem;
+  font-weight:700;
+}
+.life-summary-grid > .result-card strong,
+.retirement-result-grid > .result-card strong{
+  margin:0;
+  color:#334155;
+  font-size:clamp(1rem,2.6vw,1.3rem);
+  letter-spacing:-.02em;
+  overflow-wrap:anywhere;
+}
+.life-summary-grid > .result-card small,
+.retirement-result-grid > .result-card small{
+  margin-top:3px;
+  color:#64748b;
+  font-size:.65rem;
+  line-height:1.35;
+}
