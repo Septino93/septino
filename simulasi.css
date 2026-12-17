@@ -471,7 +471,7 @@
 .result-card span{font-size:.74rem;color:#64748b;font-weight:700}
 .result-card strong{margin:5px 0 3px;color:#334155;font-size:clamp(1.15rem,3.5vw,1.55rem);letter-spacing:-.025em}
 .result-card small{font-size:.7rem;color:#64748b}
-.life-summary-grid .shortage-highlight,.retirement-result-grid .shortage-highlight{grid-column:1/-1;order:-1;padding:20px 16px;background:#eff6ff;border:1px solid #bfdbfe;border-radius:18px}
+.life-summary-grid .shortage-highlight,.retirement-result-grid .shortage-highlight{grid-column:1/-1;order:99;padding:20px 16px;background:#eff6ff;border:1px solid #bfdbfe;border-radius:18px}
 .life-summary-grid .shortage-highlight span,.retirement-result-grid .shortage-highlight span{margin-bottom:7px;color:#31577e;font-size:.82rem;font-weight:800}
 .life-summary-grid .shortage-highlight strong,.retirement-result-grid .shortage-highlight strong{color:#1d4ed8;font-size:clamp(1.8rem,6vw,2.65rem);font-weight:900;letter-spacing:-.04em;line-height:1.15}
 @media(max-width:520px){.life-summary-grid .shortage-highlight,.retirement-result-grid .shortage-highlight{padding:18px 12px}.life-summary-grid .shortage-highlight strong,.retirement-result-grid .shortage-highlight strong{font-size:clamp(1.65rem,8vw,2.25rem)}}
